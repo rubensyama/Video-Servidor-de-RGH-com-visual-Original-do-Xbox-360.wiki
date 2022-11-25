@@ -18,6 +18,7 @@ MOSTRADOS NO VIDEO ACIMA
 
 👇👇👇
 📌 - Seja membro💲 deste canal e ajude nosso trabalho :
+
 https://bit.ly/2YCCvC0
 👆👆👆
 ➖➖➖➖➖➖➖➖➖
